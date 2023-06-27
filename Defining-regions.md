@@ -1,6 +1,6 @@
 For the most part, all region files(_Mobs.properties, Ores.properties, Structures.properties, and Biomes.properties_) can be defined in the same way.
 
-The only exception to this is Biomes which have an additional part that I'll explain [here](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
+The only exception to this are Biomes which has an additional part that I'll explain [here](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
 
 This is based off a whitelist, so if you want to define a region, you have to put in everything you want in that region specifically.
 
