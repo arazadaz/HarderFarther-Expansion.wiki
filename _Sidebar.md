@@ -4,7 +4,7 @@
 
 ## **Defining Regions**
 
-* ### [General](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
+* ### [General](https://github.com/arazadaz/HarderFarther-Fabric/wiki/Defining-regions)
 * ### [Biomes](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
 
 ## **Extra**
