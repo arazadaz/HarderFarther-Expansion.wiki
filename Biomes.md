@@ -1,6 +1,6 @@
 Biomes, just like any of the other regions, can be defined by following the example [here](https://github.com/arazadaz/HarderFarther-Fabric/wiki/Defining-regions)
 
-However, there's a little niche to biomes. If you only add biomes using the method above, you may end up with oceans biomes showing up where terrain is or cave biomes up on the surface. 
+However, there's a little niche to biomes. If you only add biomes using the method above, you may end up with ocean biomes showing up where terrain is or even cave biomes up on the surface. 
 
 
 ***
