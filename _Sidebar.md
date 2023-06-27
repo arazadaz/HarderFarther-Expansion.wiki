@@ -1,12 +1,12 @@
-# **Getting Started**
+## **Getting Started**
 
-* ## [Home](https://github.com/arazadaz/HarderFarther-Fabric/wiki)
+* ### [Home](https://github.com/arazadaz/HarderFarther-Fabric/wiki)
 
-# **Defining Regions**
+## **Defining Regions**
 
-* ##[General](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
-* ##[Biomes](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
+* ### [General](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
+* ### [Biomes](https://github.com/arazadaz/HarderFarther-Fabric/wiki/biomes)
 
-# **Extra**
+## **Extra**
 
-* ##[Outposts](https://github.com/arazadaz/HarderFarther-Fabric/wiki/outposts)
+* ### [Outposts](https://github.com/arazadaz/HarderFarther-Fabric/wiki/outposts)
