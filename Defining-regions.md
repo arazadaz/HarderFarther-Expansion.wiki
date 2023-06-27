@@ -1,10 +1,12 @@
 For the most part, all region files(_Mobs.properties, Ores.properties, Structures.properties, and Biomes.properties_) can be defined in the same way.
 
 
+This is based off a whitelist, so if you want to define a region, you have to put in everything you want in that region specifically.
+
 ***
 
 
-By default they all have one region defined as **Section_1=>0:""**
+By default they all have one region defined as **Section_1=>0:""** When nothing is between the quotes, everything is allowed in that category.
 
 
 
@@ -14,3 +16,10 @@ Section 1 stands for the region you've defined. The number zero stands for the d
 
 ***
 # Adding new Regions
+
+Say you want to only allow hostile mobs to spawn in a new region that is over 20 percent difficulty. This can be done in the following way in the mobs.properties config.
+
+Section_2=>20:"minecraft:zombie,minecraft:skeleton,minecraft:spider,minecraft:enderman"
+
+
+Assuming you didn't modify Section 1, section 1 will spawn everything until you reach section 2(at 20 percent difficulty or higher), in which case it will only spawn hostile mobs
