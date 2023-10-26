@@ -18,7 +18,7 @@ Section_3=>66\:"minecraft\:skeleton"
 Section_2=>33\:"minecraft\:zombie"
 Section_4=>100\:""
 Section_1=>0\:"none"
-
+```
 
 Ores:
 ```
