@@ -10,4 +10,4 @@
 ## **Extra**
 
 * ### [Outposts](https://github.com/arazadaz/HarderFarther-Fabric/wiki/outposts)
-* ### [Outposts](https://github.com/arazadaz/HarderFarther-Expansion/wiki/Example-Configurations)
+* ### [Examples](https://github.com/arazadaz/HarderFarther-Expansion/wiki/Example-Configurations)
